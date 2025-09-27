@@ -1,7 +1,7 @@
 public class Carta {
     // Crear un mazo de 52 cartas (4 figuras y 13 valores)
     private int valorNumerico;
-    private TIPO tipo;
+    public TIPO tipo;
 
     public enum TIPO {
         CORAZONES, DIAMANTES, TREBOLES, PICAS
